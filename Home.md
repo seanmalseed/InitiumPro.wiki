@@ -66,6 +66,13 @@ Watch your strength, dexterity and intelligence grow!
 
 The long text about instance time left is removed, in favor of a nice concise timer in the top left.
 
+### Other little things added
+
+* Image rendering changed to make all images look better on high res screens, and allow for images to be zoomed in without blurriness and while maintaining the retro pixel look
+* Navigation buttons are now compact
+* Type of area you are in is now visible in the top-left
+
+
 
 
 
