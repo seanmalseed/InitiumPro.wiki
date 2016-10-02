@@ -13,17 +13,18 @@
 
 ### New local item overview
 ***
-
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/b196c1af-577f-4506-9fc7-6af1ad1b6d53/00001464.png)
 
 * A new local item overview is always visible and sorted by name, without having to click on 'Nearby items'.
 
 ###View all local item stats at the same time, and take all
+***
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/c93eae5a-df3a-4909-85a4-de12c9ab0f8e/00001465.png)
 
 * Clicking "View all" brings up a list of all the items, along with all of their stats, for easy comparison. Clicking "Take all" will attempt to puck up all local items of that type.
 
 ###Automatically pick up gold
+***
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/8a2e8bb4-157c-4916-b321-5946d381fd48/00001471.png)
 
 * You will automatically pick up gold when you walk into an area, and after a battle.
