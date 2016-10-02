@@ -44,6 +44,11 @@ Now the local merchants screen lists the items in each shop right under their na
 ### Instance timer is now in the top-left, next to the instance name
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/151c32b9-d985-4a77-830a-a53da544b5c3/00001472.png)
 
+### Items in shops now have all stats visible at the same time
+![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/099ac116-9c39-4068-aeeb-274281d1f5b8/00001479.png)
+
+Easily compare items from the main shop screen without having to click on each one. Also adds a "Hide sold items" button to make finding gear for purchase easier.
+
 The long text about instance time left is removed, in favor of a nice concise timer in the top left.
 
 ### Compact attack buttons
