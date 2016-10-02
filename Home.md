@@ -1,6 +1,8 @@
 # InitiumPro
 <a href="https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/">Greasemonkey</a>/<a href="http://tampermonkey.net/">Tampermonkey</a> add-on for the browser-based MMORPG Initium.
 
+![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/0aef0c46-e518-43a2-ba32-bc0ec3b7a103/00001469.png)
+
 ## `How to use:`
 
 1. Install Tampermonkey for Chrome, or Greasemonkey for Firefox
@@ -17,8 +19,8 @@ A new local item overview is always visible and sorted by name, without having t
 Clicking "View all" brings up a list of all the items, along with all of their stats, for easy comparison. Clicking "Take all" will attempt to puck up all local items of that type.
 ###Automatically pick up gold
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/8a2e8bb4-157c-4916-b321-5946d381fd48/00001471.png)
+
 You will automatically pick up gold when you walk into an area, and after a battle
-![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/0aef0c46-e518-43a2-ba32-bc0ec3b7a103/00001469.png)
 ### Shortcut keys are added to the main view
 Now you don't have to stop and scroll down to see the exit hot keys!
 ### Other known exits are added to the main view
