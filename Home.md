@@ -34,7 +34,12 @@ Now you don't have to stop and scroll down to see the exit hot keys!
 ### Other known exits are added to the main view
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/5ff12179-fc2c-48fa-91b0-f8b1b10bc34b/00001470.png)
 
-Always know what exits are available without having to scroll
+Always know what exits are available without having to scroll.
+
+### See what shops have in stock without having to click on each one
+![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/89fea120-da0d-4e7d-aec5-85bd4613329d/00001478.png)
+
+Now the local merchants screen lists the items in each shop right under their name!
 
 ### Instance timer is now in the top-left, next to the instance name
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/151c32b9-d985-4a77-830a-a53da544b5c3/00001472.png)
