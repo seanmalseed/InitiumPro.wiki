@@ -27,6 +27,7 @@ Clicking "View all" brings up a list of all the items, along with all of their s
 You will automatically pick up gold when you walk into an area, and after a battle.
 
 ### Shortcut keys are added to the main view
+![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/7f107f90-60a7-4675-a6db-93d83712779e/00001476.png)
 
 Now you don't have to stop and scroll down to see the exit hot keys!
 
