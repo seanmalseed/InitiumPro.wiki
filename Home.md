@@ -13,22 +13,42 @@
 
 ### New local item overview
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/b196c1af-577f-4506-9fc7-6af1ad1b6d53/00001464.png)
+
 A new local item overview is always visible and sorted by name, without having to click on 'Nearby items'.
+
 ###View all local item stats at the same time, and take all
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/c93eae5a-df3a-4909-85a4-de12c9ab0f8e/00001465.png)
+
 Clicking "View all" brings up a list of all the items, along with all of their stats, for easy comparison. Clicking "Take all" will attempt to puck up all local items of that type.
+
 ###Automatically pick up gold
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/8a2e8bb4-157c-4916-b321-5946d381fd48/00001471.png)
 
-You will automatically pick up gold when you walk into an area, and after a battle
+You will automatically pick up gold when you walk into an area, and after a battle.
+
 ### Shortcut keys are added to the main view
+
 Now you don't have to stop and scroll down to see the exit hot keys!
+
 ### Other known exits are added to the main view
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/5ff12179-fc2c-48fa-91b0-f8b1b10bc34b/00001470.png)
+
 Always know what exits are available without having to scroll
+
 ### Instance timer is now in the top-left, next to the instance name
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/151c32b9-d985-4a77-830a-a53da544b5c3/00001472.png)
+
+### Compact attack buttons
+![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/0fdc2cd4-b0da-4f9f-ac48-9ab067a35d2f/00001475.png)
+
+Attack buttons all on one row for convenience.
+
 The long text about instance time left is removed, in favor of a nice concise timer in the top left.
+
+### Inventory capacity in top bar
+![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/735bfabf-42f7-4d0e-b29a-b194345bc40f/00001474.png)
+
+
 
 
 
