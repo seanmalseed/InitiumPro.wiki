@@ -71,6 +71,11 @@ Watch your strength, dexterity and intelligence grow!
 
 The long text about instance time left is removed, in favor of a nice concise timer in the top left.
 
+### Extra hotkeys
+
+* **C** Create new campsite
+* **H** Show hidden paths
+
 ### Other little things added
 
 * Image rendering changed to make all images look better on high res screens, and allow for images to be zoomed in without blurriness and while maintaining the retro pixel look
