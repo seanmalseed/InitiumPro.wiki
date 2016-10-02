@@ -11,9 +11,9 @@
 
 ## `What InitiumPro adds:`
 
+### New local item overview
 ***
 
-## New local item overview
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/b196c1af-577f-4506-9fc7-6af1ad1b6d53/00001464.png)
 
 * A new local item overview is always visible and sorted by name, without having to click on 'Nearby items'.
