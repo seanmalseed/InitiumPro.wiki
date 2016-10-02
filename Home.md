@@ -9,6 +9,6 @@
 
 `What InitiumPro adds:`
 
-![](http://screencast.com/t/NQ2n7I59)
+![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/b196c1af-577f-4506-9fc7-6af1ad1b6d53/00001464.png)
 
 
