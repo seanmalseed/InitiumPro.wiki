@@ -39,15 +39,22 @@ Always know what exits are available without having to scroll
 ### Instance timer is now in the top-left, next to the instance name
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/151c32b9-d985-4a77-830a-a53da544b5c3/00001472.png)
 
+The long text about instance time left is removed, in favor of a nice concise timer in the top left.
+
 ### Compact attack buttons
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/0fdc2cd4-b0da-4f9f-ac48-9ab067a35d2f/00001475.png)
 
-Attack buttons all on one row for convenience.
-
-The long text about instance time left is removed, in favor of a nice concise timer in the top left.
+Attack buttons all on one row makes sure you can attack without having to scroll.
 
 ### Inventory capacity in top bar
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/735bfabf-42f7-4d0e-b29a-b194345bc40f/00001474.png)
+
+Have room for that new thing? Now you'll always know.
+
+### Your stats are always visible
+![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/9fad60b4-3740-4e93-96b9-0f720528a6eb/00001477.png)
+
+Watch your strength, dexterity and intelligence grow!
 
 
 
