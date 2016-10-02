@@ -59,12 +59,12 @@ Have room for that new thing? Now you'll always know.
 ### Your stats are always visible
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/9fad60b4-3740-4e93-96b9-0f720528a6eb/00001477.png)
 
+Watch your strength, dexterity and intelligence grow!
+
 ### Click on the candle to light up the area
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/bc3836d1-73b2-41a9-90cc-fdf60d2dd6b4/00001480.png)
 
 Clicking on the little candle will light up the area when it's dark.
-
-Watch your strength, dexterity and intelligence grow!
 
 ### Instance timer is now in the top-left, next to the instance name
 ![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/151c32b9-d985-4a77-830a-a53da544b5c3/00001472.png)
@@ -73,8 +73,8 @@ The long text about instance time left is removed, in favor of a nice concise ti
 
 ### Extra hotkeys
 
-* **C** Create new campsite
-* **H** Show hidden paths
+* **C** - Create new campsite
+* **H** - Show hidden paths
 
 ### Other little things added
 
