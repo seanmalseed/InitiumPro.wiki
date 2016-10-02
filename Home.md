@@ -1,7 +1,7 @@
 # InitiumPro
 <a href="https://addons.mozilla.org/en-US/firefox/addon/greasemonkey/">Greasemonkey</a>/<a href="http://tampermonkey.net/">Tampermonkey</a> add-on for the browser-based MMORPG Initium.
 
-![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/0aef0c46-e518-43a2-ba32-bc0ec3b7a103/00001469.png)
+![](http://content.screencast.com/users/sean-malseed/folders/Jing/media/c14e56ec-8931-4f70-9356-8f4106c97c56/00001473.png)
 
 ## `How to use:`
 
