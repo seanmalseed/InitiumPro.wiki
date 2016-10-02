@@ -71,6 +71,19 @@ Clicking on the little candle will light up the area when it's dark.
 
 The long text about instance time left is removed, in favor of a nice concise timer in the top left.
 
+
+### Auto-flee
+
+Automatically flee a fight when your health drops below a specified level. Default is 70%, and can be changed in the options with the AUTO_FLEE value. Inspired by CircleMUD :)
+
+### Auto-swing
+
+After you start your attack, you will keep attacking with the same weapon until you win the fight, or hit another weapon shortcut key. This is off by default, and can be turned on in the settings by changing AUTO_SWING to true. Inspired by how CircleMUD battles work :)
+
+### Automatically confirm popups
+
+Clicks confirm on popups automatically. Really helps with the flow of creating campsites with no mouse required - especially with the extra hotkey **C** for create campsite!
+
 ### Extra hotkeys
 
 * **C** - Create new campsite
@@ -78,6 +91,8 @@ The long text about instance time left is removed, in favor of a nice concise ti
 
 ### Other little things added
 
+* You automatically rest when you enter a rest area with any damage
+* Option to automatically "Leave and forget" a battle site after winning (set AUTO_LEAVE_FORGET to true in the options)
 * Image rendering changed to make all images look better on high res screens, and allow for images to be zoomed in without blurriness and while maintaining the retro pixel look
 * Navigation buttons are now compact
 * Type of area you are in is now visible in the top-left
